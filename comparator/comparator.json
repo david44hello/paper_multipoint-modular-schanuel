@@ -1,0 +1,30 @@
+{
+  "challenge_module": "ModularSchanuel.Challenge.Statements",
+  "solution_module": "ModularSchanuel.Paper.Statements",
+  "theorem_names": [
+    "ModularSchanuel.Paper.lem_2_1_per_eis",
+    "ModularSchanuel.Paper.lem_2_3_minkowski_mod4",
+    "ModularSchanuel.Paper.lem_3_2_levi_splitting",
+    "ModularSchanuel.Paper.lem_3_6_spurious_branch",
+    "ModularSchanuel.Paper.lem_4_3_rank_tally",
+    "ModularSchanuel.Paper.lem_4_3_hilbert_bound",
+    "ModularSchanuel.Paper.thm_4_6_transfer_contradiction",
+    "ModularSchanuel.Paper.thm_5_7_induction",
+    "ModularSchanuel.Paper.thm_1_7_split_induction",
+    "ModularSchanuel.Paper.lem_6_1_ramanujan",
+    "ModularSchanuel.Paper.lem_6_2_FM_CM",
+    "ModularSchanuel.Paper.thm_1_1_main1",
+    "ModularSchanuel.Paper.thm_1_2_main2_MSCD",
+    "ModularSchanuel.Paper.thm_1_2_main2_MSC",
+    "ModularSchanuel.Paper.thm_1_3_main3_a",
+    "ModularSchanuel.Paper.thm_1_3_main3_b",
+    "ModularSchanuel.Paper.thm_1_3_main3_c",
+    "ModularSchanuel.Paper.thm_1_3_main3_c_rat",
+    "ModularSchanuel.Paper.cor_1_4_five_constants",
+    "ModularSchanuel.Paper.thm_1_5_main4",
+    "ModularSchanuel.Paper.cor_1_6_e2_zeros",
+    "ModularSchanuel.Paper.rem_6_4_sebbar"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

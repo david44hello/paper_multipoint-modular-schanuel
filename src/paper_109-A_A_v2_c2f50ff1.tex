@@ -118,6 +118,7 @@
 \newcommand{\adj}{\mathrm{adj}}
 \newcommand{\smat}[4]{\begin{psmallmatrix}#1 & #2 \\ #3 & #4\end{psmallmatrix}}
 
+\newcommand{\chronitem}{\par\hangindent=1.05em\hangafter=1\noindent\makebox[1.05em][l]{\textbullet}}
 \title[Multi-Point Modular Schanuel and Bertrand's Conjectures]{The Multi-Point Modular Schanuel Conjecture and Bertrand's (1997) Conjectures Are True}
 \author{Dave Goel}
 \subjclass[2020]{Primary 11J85; Secondary 11J91, 11F03, 14K05, 03C64}
@@ -129,13 +130,20 @@
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize First version: December 12, 2026. This version: December 12, 2026.
+\footnotesize $\vphantom{1}$First version: December 12, 2026.\footnotemark[1]\quad This version: December 17, 2026.
 \end{center}
 \vspace{0.5\baselineskip}
 
 \begin{abstract}
-We prove the full multi-point complex Modular Schanuel Conjecture, with and without derivatives, and both of Daniel Bertrand's (1997) algebraic-nome conjectures featured in Waldschmidt's \emph{Open Diophantine Problems}. Building on three December 2026 preprints on period monodromy, Mumford--Tate groups, and exponential Schanuel, we establish the general joint multi-point modular--exponential Schanuel inequality across arbitrary collections of complex-multiplication (CM) fields, non-CM modular orbits, and complex exponentials, together with its extension to Weierstrass elliptic points and zeta values on multiple varying elliptic curves. Consequences include the multi-point Modular Lindemann--Weierstrass theorem, simultaneous algebraic independence of the five classical constants $\pi, e^\pi, e^{\pi\sqrt{3}}, \Gamma(1/4), \Gamma(1/3)$, exact classification of algebraic relations between $j$-invariants at two algebraic nomes by classical modular polynomials of explicit primitive level, and full algebraic independence across arbitrary finite collections of zeros of Ramanujan's weight-two Eisenstein series that are pairwise distinct modulo $\ZZ$.
+We prove the full multi-point complex Modular Schanuel Conjecture, with and without derivatives, and both of Daniel Bertrand's (1997) algebraic-nome conjectures featured in Waldschmidt's \emph{Open Diophantine Problems}. Building on three December 2026 preprints on period monodromy, Mumford--Tate groups, and exponential Schanuel, we establish the general joint multi-point modular--exponential Schanuel inequality across arbitrary collections of complex-multiplication (CM) fields, non-CM modular orbits, and complex exponentials, together with its extension to Weierstrass elliptic points and zeta values on multiple varying elliptic curves. Consequences include the multi-point Modular Lindemann--Weierstrass theorem, simultaneous algebraic independence of the five classical constants $\pi, e^\pi, e^{\pi\sqrt{3}}, \Gamma(1/4), \Gamma(1/3)$, exact classification of algebraic relations between $j$-invariants at two algebraic nomes by classical modular polynomials of explicit primitive level, and full algebraic independence across arbitrary finite collections of zeros of Ramanujan's weight-two Eisenstein series that are pairwise distinct modulo $\ZZ$. Elementary steps of the proofs are verified in Lean.\footnotemark[2]
 \end{abstract}
+\footnotetext[1]{Public chronology (all times UTC):
+\chronitem 2026-12-13, 07:15:29 UTC --- v1 (GitHub, first public release): Full PDF and \LaTeX{} source posted publicly on GitHub (\url{https://github.com/david44hello/paper_multipoint-modular-schanuel}).
+\chronitem 2026-12-13, 07:19:55 UTC --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25146515}{doi:10.5281/zenodo.25146515} (latest version at \href{https://doi.org/10.5281/zenodo.25146514}{doi:10.5281/zenodo.25146514}).
+\chronitem 2026-12-13, 07:23:03 UTC --- v1 (Hexagon Math): Submitted as \href{https://hexagonmath.org/2612.01609v1}{hexagon:2612.01609v1} (published live at 10:30:40 UTC the same day).
+\chronitem 2026-12-17 --- v2 (GitHub tag \texttt{v2}): Added verified Lean 4 formalization (\url{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean}).
+}
+\footnotetext[2]{Elementary steps of the proofs in this paper are formalized in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean}). Details: the formalization proves 22 statements. Nine are proved without external inputs, most of them in the form of their algebraic or numerical core: Lemmas~\ref{lem:per-eis}, \ref{lem:level4}, \ref{lem:levi}, \ref{lem:elim}, and~\ref{lem:hilbert}(2)--(3), the numerical contradiction step of Theorem~\ref{thm:transfer}, and the induction recurrences of Theorems~\ref{thm:full-rank} and~\ref{thm:split-paths}. The other thirteen, namely Lemmas~\ref{lem:ramanujan} and~\ref{lem:FM}(3), Theorems~\ref{thm:main1}--\ref{thm:main3} and~\ref{thm:main4}, Corollaries~\ref{cor:five-constants} and~\ref{cor:e2-zeros}, and Remark~\ref{rem:sebbar}, are deduced in Lean from explicitly stated hypotheses: classical facts on modular forms (Ramanujan's differential equations, modular polynomials, algebraicity of CM values of $j$, and the Chowla--Selberg formulas), \cite[Theorem~1.1]{OAI-S} for Theorem~\ref{thm:main3}(b)--(c), and two steps of this paper that are not formalized: Lemma~\ref{lem:FM}(2) together with the $q$-expansion step of Theorem~\ref{thm:main4}, and the transcendence-degree lower bound of Theorem~\ref{thm:full-rank}. The Hodge-theoretic, Mumford--Tate, $1$-motive, and monodromy arguments of Sections~\ref{sec:setup}--\ref{sec:monodromy} and~\ref{sec:split} remain outside the formalization.}
 
 \section{Introduction and main results}\label{sec:intro}
 
@@ -1531,7 +1539,7 @@ Let $Z_1, \dots, Z_m \in \HH_g$ ($g \ge 2$) represent $m \ge 1$ principally pola
 \end{breakconjecture}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author in a continuous critical dialogue, variously with Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
 
 \appendix
 
