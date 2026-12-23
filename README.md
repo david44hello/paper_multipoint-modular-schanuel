@@ -18,8 +18,6 @@ Key consequences include:
 3. **Simultaneous Five-Constant Independence:** algebraic independence of `π`, `e^π`, `e^(π√3)`, `Γ(1/4)`, and `Γ(1/3)` over the algebraic numbers (Corollary 1.4).
 4. **Zeros of Ramanujan's Eisenstein Series E₂:** full simultaneous algebraic independence across arbitrary finite collections of zeros pairwise distinct modulo integers (Theorem 1.5, Corollary 1.6).
 
-Elementary steps of the proofs are verified in Lean.
-
 ## Repository Contents
 
 - `paper/multipoint_modular_schanuel_v3.pdf` — Compiled manuscript, version `v3` (37 pages, 3 figures, 1 table).
