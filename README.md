@@ -1,11 +1,11 @@
 # The Multi-Point Modular Schanuel Conjecture and Bertrand's (1997) Conjectures Are True
 
-**Author:** Dave Goel (`0009-0008-7568-1943`)  
-**Version:** v2 (December 17, 2026; first version December 12, 2026)  
-**Pages:** 37 pages, 3 figures, 1 table  
-**MSC 2020:** Primary 11J85; Secondary 11J91, 11F03, 14K05, 03C64  
-**Zenodo DOI (latest version):** [10.5281/zenodo.25146514](https://doi.org/10.5281/zenodo.25146514)  
-**Hexagon Math:** [hexagonmath.org/2612.01609](https://hexagonmath.org/2612.01609)
+**Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** v3  
+**Permanent record:** https://mathpreprints.org/SLZII.MXMYQ  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25560388  
+**Zenodo (all versions):** https://doi.org/10.5281/zenodo.25146514  
+**Hexagon:** https://hexagonmath.org/2612.01609  
 
 ## Overview
 
@@ -20,17 +20,16 @@ Key consequences include:
 
 Elementary steps of the proofs are verified in Lean.
 
-## Lean 4 formalization
-
-The folder [`lean/`](lean/) contains a Lean 4 formalization of elementary steps of the paper's proofs (zero custom axioms; checked with `lake comparator` using `nanoda 0.4.32`). It proves 22 statements: nine without external inputs, mostly in the form of their algebraic or numerical core, and thirteen, including Theorems 1.1–1.3 and 1.5, deduced in Lean from explicitly stated hypotheses. The Hodge-theoretic, Mumford–Tate, 1-motive, and monodromy arguments of Sections 2–5 and 7 remain outside the formalization. See [`lean/README.md`](lean/README.md) and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md) for the exact scope and how to verify.
-
 ## Repository Contents
 
-- `paper/paper_109-A_A_v2_c2f50ff1.pdf` — Compiled manuscript, version v2 (37 pages).
-- `src/paper_109-A_A_v2_c2f50ff1.tex` — Clean standalone LaTeX source (builds identically with 2-pass `pdflatex`).
-- `lean/` — Lean 4 formalization (Apache License 2.0).
-- `comparator/` — Statement file and configuration for `lake comparator`.
-- Earlier version: tag [`v1.02`](https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v1.02).
+- `paper/multipoint_modular_schanuel_v3.pdf` — Compiled manuscript, version `v3` (37 pages, 3 figures, 1 table).
+- `src/multipoint_modular_schanuel_v3.tex` — Clean standalone LaTeX source (builds identically with 2-pass `pdflatex`).
+- `lean/`, `comparator/` — Lean 4 formalization and `lake comparator` challenge harness (pinned at tag [`v2`](https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean), Apache License 2.0).
+- Earlier releases: tags [`v2`](https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2).
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean (checked with `lake comparator` using `nanoda` 0.4.32). 9 of 22 checked statements are proved unconditionally (the algebraic field-equivalence core of Lemma 2.1 assuming the homothety identities, Minkowski mod-4 torsion-freeness of Lemma 2.3, the Levi-splitting and translation-constraint core of Lemma 3.2 assuming a lifted dilation and scalar-closed kernel, spurious-branch cancellation of Lemma 3.6, the numerical tangent-rank tally and binomial inequality of Lemma 4.3 parts 2–3, the contact-vs-Hilbert contradiction of Theorem 4.6, and the abstract dimension-peeling recurrences of Theorems 5.7 and 1.7), and 13 (Lemma 6.1, Lemma 6.2 part 3, Theorems 1.1–1.3 and 1.5, Corollaries 1.4 and 1.6, and Remark 6.4) are proved from a classical modular-forms interface encoding Ramanujan's differential equations, modular polynomials, CM values of j, and Chowla–Selberg formulas, OpenAI's exponential Schanuel theorem (OpenAI, 2026, Schanuel) for Theorem 1.3 parts b–c, two unformalized own steps of this paper—Lemma 6.2 part 2 together with the q-expansion step of Theorem 1.5, and the full-rank transcendence-degree lower bound of Theorem 5.7—and compatible Legendre scaling data for Remark 6.4 part 1, passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). The unconditional statements of Theorems 1.1–1.3, 1.5, and 1.7, Corollaries 1.4 and 1.6, Lemmas 6.1 and 6.2, and Remark 6.4, together with the Hodge-theoretic, Mumford–Tate, 1-motive, and monodromy arguments of Sections 2–5 and 7 are not formalized as stated.
 
 ## Rights
 

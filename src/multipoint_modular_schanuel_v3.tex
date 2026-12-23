@@ -124,26 +124,31 @@
 \subjclass[2020]{Primary 11J85; Secondary 11J91, 11F03, 14K05, 03C64}
 \keywords{Modular Schanuel conjecture, Bertrand's conjectures, algebraic independence, quasi-modular forms, Eisenstein series, Nesterenko's theorem, monodromy, Mumford--Tate groups}
 
+\usepackage{xurl}
+\dimen\footins=9.2in
 \begin{document}
 
 \maketitle
 
 \begin{center}
-\vspace{-1.2\baselineskip}
-\footnotesize $\vphantom{1}$First version: December 12, 2026.\footnotemark[1]\quad This version: December 17, 2026.
+\vspace{-1.6\baselineskip}
+\footnotesize \href{https://doi.org/10.5281/zenodo.25146515}{December 12, 2026}\footnotemark[1] \textperiodcentered{} \href{https://mathpreprints.org/SLZII.MXMYQ}{mathpreprints.org/SLZII.MXMYQ}
 \end{center}
-\vspace{0.5\baselineskip}
+\vspace{0.1\baselineskip}
 
 \begin{abstract}
-We prove the full multi-point complex Modular Schanuel Conjecture, with and without derivatives, and both of Daniel Bertrand's (1997) algebraic-nome conjectures featured in Waldschmidt's \emph{Open Diophantine Problems}. Building on three December 2026 preprints on period monodromy, Mumford--Tate groups, and exponential Schanuel, we establish the general joint multi-point modular--exponential Schanuel inequality across arbitrary collections of complex-multiplication (CM) fields, non-CM modular orbits, and complex exponentials, together with its extension to Weierstrass elliptic points and zeta values on multiple varying elliptic curves. Consequences include the multi-point Modular Lindemann--Weierstrass theorem, simultaneous algebraic independence of the five classical constants $\pi, e^\pi, e^{\pi\sqrt{3}}, \Gamma(1/4), \Gamma(1/3)$, exact classification of algebraic relations between $j$-invariants at two algebraic nomes by classical modular polynomials of explicit primitive level, and full algebraic independence across arbitrary finite collections of zeros of Ramanujan's weight-two Eisenstein series that are pairwise distinct modulo $\ZZ$. Elementary steps of the proofs are verified in Lean.\footnotemark[2]
+We prove the full multi-point complex Modular Schanuel Conjecture, with and without derivatives, and both of Daniel Bertrand's (1997) algebraic-nome conjectures featured in Waldschmidt's \emph{Open Diophantine Problems}. Building on three December 2026 preprints on period monodromy, Mumford--Tate groups, and exponential Schanuel, we establish the general joint multi-point modular--exponential Schanuel inequality across arbitrary collections of complex-multiplication (CM) fields, non-CM modular orbits, and complex exponentials, together with its extension to Weierstrass elliptic points and zeta values on multiple varying elliptic curves. Consequences include the multi-point Modular Lindemann--Weierstrass theorem, simultaneous algebraic independence of the five classical constants $\pi, e^\pi, e^{\pi\sqrt{3}}, \Gamma(1/4), \Gamma(1/3)$, exact classification of algebraic relations between $j$-invariants at two algebraic nomes by classical modular polynomials of explicit primitive level, and full algebraic independence across arbitrary finite collections of zeros of Ramanujan's weight-two Eisenstein series that are pairwise distinct modulo $\ZZ$.\footnotemark[2]
 \end{abstract}
-\footnotetext[1]{Public chronology (all times UTC):
-\chronitem 2026-12-13, 07:15:29 UTC --- v1 (GitHub, first public release): Full PDF and \LaTeX{} source posted publicly on GitHub (\url{https://github.com/david44hello/paper_multipoint-modular-schanuel}).
-\chronitem 2026-12-13, 07:19:55 UTC --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25146515}{doi:10.5281/zenodo.25146515} (latest version at \href{https://doi.org/10.5281/zenodo.25146514}{doi:10.5281/zenodo.25146514}).
-\chronitem 2026-12-13, 07:23:03 UTC --- v1 (Hexagon Math): Submitted as \href{https://hexagonmath.org/2612.01609v1}{hexagon:2612.01609v1} (published live at 10:30:40 UTC the same day).
-\chronitem 2026-12-17 --- v2 (GitHub tag \texttt{v2}): Added verified Lean 4 formalization (\url{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean}).
+{\renewcommand{\footnotesize}{\fontsize{6.3}{7.2}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/main/timestamps}{timestamp proofs} on GitHub):
+\leftmargini=2\labelsep\begin{itemize}\raggedright
+\item \textbf{2026-12-13, 07:19 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25146515}{doi:10.5281/zenodo.25146515} (latest \href{https://doi.org/10.5281/zenodo.25146514}{25146514}) $\cdot$ \href{https://hexagonmath.org/2612.01609}{Hexagon 2612.01609}
+\item \textbf{2026-12-17, 22:44 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25356680}{doi:10.5281/zenodo.25356680} $\cdot$ \href{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2}{GitHub v2}
+\item \textbf{2026-12-23, 09:55 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25560388}{doi:10.5281/zenodo.25560388} $\cdot$ \href{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v3}{GitHub v3}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 9 of 22 checked statements are proved unconditionally (the algebraic field-equivalence core of~Lemma~2.1 assuming the homothety identities, Minkowski mod-4 torsion-freeness of~Lemma~2.3, the Levi-splitting and translation-constraint core of~Lemma~3.2 assuming a lifted dilation and scalar-closed kernel, spurious-branch cancellation of~Lemma~3.6, the numerical tangent-rank tally and binomial inequality of~Lemma~4.3 parts~2--3, the contact-vs-Hilbert contradiction of~Theorem~4.6, and the abstract dimension-peeling recurrences of~Theorems~5.7 and~1.7), and 13 (Lemma~6.1, Lemma~6.2 part~3, Theorems~1.1--1.3 and~1.5, Corollaries~1.4 and~1.6, and~Remark~6.4) are proved from a classical modular-forms interface encoding Ramanujan's differential equations, modular polynomials, CM values of $j$, and Chowla--Selberg formulas, OpenAI's exponential Schanuel theorem~\cite{OAI-S} for~Theorem~1.3 parts~b--c, two unformalized own steps of this paper---Lemma~6.2 part~2 together with the $q$-expansion step of~Theorem~1.5, and the full-rank transcendence-degree lower bound of~Theorem~5.7---and compatible Legendre scaling data for~Remark~6.4 part~1, passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). The unconditional statements of~Theorems~1.1--1.3, 1.5, and~1.7, Corollaries~1.4 and~1.6, Lemmas~6.1 and~6.2, and~Remark~6.4, together with the Hodge-theoretic, Mumford--Tate, $1$-motive, and monodromy arguments of~Sections~2--5 and~7 are not formalized as stated.}
 }
-\footnotetext[2]{Elementary steps of the proofs in this paper are formalized in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v2/lean}). Details: the formalization proves 22 statements. Nine are proved without external inputs, most of them in the form of their algebraic or numerical core: Lemmas~\ref{lem:per-eis}, \ref{lem:level4}, \ref{lem:levi}, \ref{lem:elim}, and~\ref{lem:hilbert}(2)--(3), the numerical contradiction step of Theorem~\ref{thm:transfer}, and the induction recurrences of Theorems~\ref{thm:full-rank} and~\ref{thm:split-paths}. The other thirteen, namely Lemmas~\ref{lem:ramanujan} and~\ref{lem:FM}(3), Theorems~\ref{thm:main1}--\ref{thm:main3} and~\ref{thm:main4}, Corollaries~\ref{cor:five-constants} and~\ref{cor:e2-zeros}, and Remark~\ref{rem:sebbar}, are deduced in Lean from explicitly stated hypotheses: classical facts on modular forms (Ramanujan's differential equations, modular polynomials, algebraicity of CM values of $j$, and the Chowla--Selberg formulas), \cite[Theorem~1.1]{OAI-S} for Theorem~\ref{thm:main3}(b)--(c), and two steps of this paper that are not formalized: Lemma~\ref{lem:FM}(2) together with the $q$-expansion step of Theorem~\ref{thm:main4}, and the transcendence-degree lower bound of Theorem~\ref{thm:full-rank}. The Hodge-theoretic, Mumford--Tate, $1$-motive, and monodromy arguments of Sections~\ref{sec:setup}--\ref{sec:monodromy} and~\ref{sec:split} remain outside the formalization.}
+\setcounter{footnote}{2}
 
 \section{Introduction and main results}\label{sec:intro}
 
@@ -1539,7 +1544,7 @@ Let $Z_1, \dots, Z_m \in \HH_g$ ($g \ge 2$) represent $m \ge 1$ principally pola
 \end{breakconjecture}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \appendix
 
